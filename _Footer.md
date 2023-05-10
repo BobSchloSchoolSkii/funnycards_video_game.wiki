@@ -1,0 +1,1 @@
+FUNNYCARDS are copyright BS Studios. All rights reserved.
